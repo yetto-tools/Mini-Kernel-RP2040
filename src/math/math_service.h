@@ -34,7 +34,13 @@ typedef struct {
     uint32_t elapsed_ticks;
 } math_result_t;
 
+/** Inicializa el estado estático del servicio matemático. */
 void math_service_init(void);
+
+/**
+ * Ejecuta sincrónicamente un trabajo matemático entero.
+ * @return Resultado con MATH_ERR_INVALID_ARGUMENT si @p job es NULL.
+ */
 math_result_t math_execute(const math_job_t *job);
 
 #endif

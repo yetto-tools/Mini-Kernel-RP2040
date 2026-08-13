@@ -4,6 +4,11 @@ static task_control_block_t task_table[TASK_MAX_COUNT];
 static size_t active_task_count;
 
 enum {
+    /*
+     * El frame completo crece hacia direcciones menores:
+     * [0..7]   R4-R11, restaurados por software.
+     * [8..15]  R0-R3, R12, LR, PC y xPSR, restaurados por excepción.
+     */
     FRAME_R4 = 0,
     FRAME_R0 = 8,
     FRAME_LR = 13,
