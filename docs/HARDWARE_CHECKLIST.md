@@ -11,7 +11,6 @@
 
 - Adaptador USB-UART de 3.3 V.
 - Analizador lógico.
-- Depurador SWD compatible.
 - LED y resistencia para pruebas.
 - Display SPI, modelo por confirmar.
 
