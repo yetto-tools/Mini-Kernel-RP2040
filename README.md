@@ -31,17 +31,22 @@ La versión inicial debe funcionar en un solo núcleo y usar UART como entrada y
 5. Añadir shell, parser, servicio matemático y salida SPI.
 6. Sustituir progresivamente componentes del SDK cuando el objetivo académico requiera control bare-metal directo.
 
-## Documentos principales
+## Documentación de uso
 
-- `docs/PROJECT_CONTEXT.md`: contexto y alcance.
-- `docs/ARCHITECTURE.md`: arquitectura lógica y módulos.
-- `docs/REQUIREMENTS.md`: requisitos y criterios de aceptación.
-- `docs/ROADMAP.md`: fases y dependencias.
-- `docs/DECISIONS.md`: decisiones técnicas iniciales.
 - `docs/COMMANDS.md`: diseño de la shell.
-- `docs/SOURCES.md`: documentación técnica oficial.
 - `docs/BUILD_AND_FLASH.md`: compilación, carga y prueba UART reproducibles.
+- `docs/HARDWARE_CHECKLIST.md`: hardware, cableado y precauciones eléctricas.
 - `TASKS.md`: backlog inicial.
+
+## Documentación técnica
+
+- `design/PROJECT_CONTEXT.md`: contexto y alcance académico.
+- `design/ARCHITECTURE.md`: arquitectura lógica y módulos.
+- `design/REQUIREMENTS.md`: requisitos y criterios de aceptación.
+- `design/ROADMAP.md`: fases y dependencias.
+- `design/DECISIONS.md`: decisiones técnicas.
+- `design/SOURCES.md`: fuentes técnicas oficiales.
+- `design/EXTERNAL_DEPENDENCIES.md`: dependencias del entorno.
 
 ## Compilación inicial en Windows
 

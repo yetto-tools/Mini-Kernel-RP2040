@@ -95,7 +95,7 @@ USB y del display. Los pines pueden cambiarse más adelante mediante una decisi�
 documentada si el hardware final lo requiere.
 
 Fuentes: documentación oficial de las API `hardware_uart` y `hardware_gpio` del
-Pico SDK, enlazada desde `docs/SOURCES.md`.
+Pico SDK, enlazada desde `design/SOURCES.md`.
 
 Estado: aceptada para la fase de bring-up; pendiente de validación en hardware.
 

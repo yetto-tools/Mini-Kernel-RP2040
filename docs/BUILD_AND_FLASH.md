@@ -10,7 +10,7 @@
 - Pico SDK.
 
 Las fuentes oficiales de Pico SDK y Arm GNU Toolchain están registradas en
-`SOURCES.md`. En Windows, los scripts también reconocen estas instalaciones
+`../design/SOURCES.md`. En Windows, los scripts también reconocen estas instalaciones
 locales ignoradas por Git:
 
 ```text

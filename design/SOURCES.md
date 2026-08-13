@@ -29,4 +29,4 @@ Consultar estas fuentes antes de implementar registros, excepciones, periférico
 
 ## Regla de uso
 
-Una decisión que dependa de registros, excepciones, alineamiento, pila o secuencia de arranque debe citar la sección exacta de una fuente oficial dentro del comentario del cambio o en `docs/DECISIONS.md`.
+Una decisión que dependa de registros, excepciones, alineamiento, pila o secuencia de arranque debe citar la sección exacta de una fuente oficial dentro del comentario del cambio o en `design/DECISIONS.md`.
