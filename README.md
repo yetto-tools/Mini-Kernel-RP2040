@@ -33,7 +33,6 @@ La versión inicial debe funcionar en un solo núcleo y usar UART como entrada y
 
 ## Documentos principales
 
-- `AGENTS.md`: reglas para los agentes de IA.
 - `docs/PROJECT_CONTEXT.md`: contexto y alcance.
 - `docs/ARCHITECTURE.md`: arquitectura lógica y módulos.
 - `docs/REQUIREMENTS.md`: requisitos y criterios de aceptación.
