@@ -41,7 +41,7 @@ F1-07; ninguna se considera validada en hardware.
 
 - [x] F2-01 Definir TCB, estados y tabla estática.
 - [x] F2-02 Crear tareas con pilas independientes y guardas.
-- [ ] F2-03 Preparar el contexto inicial.
+- [x] F2-03 Preparar el contexto inicial.
 - [ ] F2-04 Implementar `yield` y Round Robin cooperativo.
 - [ ] F2-05 Demostrar tres tareas alternando sin corrupción de pila.
 
@@ -51,8 +51,13 @@ Evidencia F2-01: `tests/test_task_model.c` compila en host con C11, advertencias
 como errores, y termina con código cero. El firmware RP2040 también compila.
 
 Evidencia F2-02: la misma prueba crea las ocho tareas, verifica argumentos
-inválidos, pila mínima, capacidad agotada, estado suspendido y detección de una
-guarda alterada. Termina con código cero y el firmware RP2040 compila.
+inválidos, pila mínima, capacidad agotada y detección de una guarda alterada.
+El estado inicial fue actualizado a `TASK_READY` por F2-03.
+La prueba termina con código cero y el firmware RP2040 compila.
+
+Evidencia F2-03: la prueba host verifica alineación de 8 bytes, límites de las 16
+palabras del frame, argumento en `R0`, entrada en `PC`, bit Thumb en `xPSR` y
+estado `TASK_READY`. Termina con código cero y el firmware RP2040 compila.
 
 ## Fase 3 — Cambio de contexto y scheduler preventivo
 

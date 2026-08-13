@@ -21,8 +21,24 @@ contexto. El mínimo es una política conservadora inicial del proyecto, no una
 garantía de suficiencia para todas las funciones; se ajustará con mediciones de
 uso de pila.
 
-Estado: aceptada; pendiente de validar la dirección de crecimiento y el frame
-inicial durante F2-03 con la documentación oficial de Cortex-M0+.
+Estado: reemplazada parcialmente por ADR-015 para la preparación del contexto.
+
+## ADR-015 Frame inicial Cortex-M0+
+
+Decisión: construir 16 palabras desde un tope de pila alineado a 8 bytes. Las
+primeras ocho representan `R4-R11`, preservados por software; las siguientes
+ocho representan el frame de excepción `R0-R3`, `R12`, `LR`, `PC`, `xPSR`.
+`R0` recibe el argumento, `PC` la entrada, `LR` una trampa de retorno y `xPSR`
+se inicializa con el bit T (`0x01000000`). La tarea pasa a `TASK_READY`.
+
+Motivo: coincide con el frame básico restaurado por retorno de excepción y deja
+los registros preservados preparados para el futuro cambio de contexto.
+
+Fuentes: Arm Cortex-M0+ Devices Generic User Guide, sección "Exception entry and
+return"; CMSIS `core_cm0plus.h` incluido en Pico SDK 2.2.0, que define los
+valores `EXC_RETURN` para Cortex-M0+.
+
+Estado: aceptada; la restauración real queda pendiente de F2-04/F3.
 
 ## ADR-002 Entorno
 

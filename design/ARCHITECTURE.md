@@ -115,9 +115,11 @@ sigue siendo provisional y cualquier modificación debe registrarse en
 
 La memoria de cada pila pertenece al llamador y debe permanecer válida durante
 toda la vida de la tarea. Se requieren al menos 64 palabras de 32 bits. La
-primera palabra contiene la guarda `0xDEADBEEF`; el resto se utilizará para el
-contexto y la ejecución. Hasta construir el frame inicial, una tarea creada
-permanece en `TASK_SUSPENDED` y no puede ser seleccionada por el scheduler.
+primera palabra contiene la guarda `0xDEADBEEF`; el resto se utiliza para el
+contexto y la ejecución. `task_create` construye un frame inicial de 16 palabras,
+alineado a 8 bytes: `R4-R11` para restauración por software y el frame de
+excepción `R0-R3`, `R12`, `LR`, `PC`, `xPSR`. Una tarea creada correctamente
+queda en `TASK_READY`.
 
 ## Restricciones de memoria
 

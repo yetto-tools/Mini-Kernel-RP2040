@@ -59,9 +59,16 @@ int main(void)
             assert(id == (int)index);
             task = task_get_by_index(index);
             assert(task != NULL);
-            assert(task->state == TASK_SUSPENDED);
+            assert(task->state == TASK_READY);
             assert(task->stack_base == stacks[index]);
-            assert(task->sp == &stacks[index][TASK_MIN_STACK_WORDS]);
+            assert(((uintptr_t)task->sp & (uintptr_t)0x7U) == 0U);
+            assert(task->sp >= &stacks[index][1]);
+            assert(task->sp + TASK_INITIAL_FRAME_WORDS <=
+                   &stacks[index][TASK_MIN_STACK_WORDS]);
+            assert(task->sp[8] ==
+                   (uint32_t)(uintptr_t)&stacks[index][1]);
+            assert(task->sp[14] == (uint32_t)(uintptr_t)test_entry);
+            assert(task->sp[15] == TASK_INITIAL_XPSR);
             assert(task->entry == test_entry);
             assert(task->argument == &stacks[index][1]);
             assert(task_stack_guard_ok((uint16_t)index) == 1);
