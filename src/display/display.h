@@ -7,7 +7,8 @@
 typedef struct {
     int (*init)(void);
     int (*clear)(void);
-    int (*write_text)(uint16_t x, uint16_t y, const char *text);
+    /** Escribe texto desde una columna y fila lógicas. */
+    int (*write_text)(uint16_t column, uint16_t row, const char *text);
     int (*set_enabled)(int enabled);
 } display_driver_t;
 

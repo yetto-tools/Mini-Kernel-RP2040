@@ -99,16 +99,16 @@ Criterio de salida: el monitor interactivo responde sin bloquear ni reiniciar el
 
 Criterio de salida: resultados y errores verificados sin operaciones de punto flotante.
 
-## Fase 7 — Display SPI
+## Fase 7 — LCD 16x2 I2C
 
-- [ ] F7-01 Confirmar el modelo físico del controlador.
-- [ ] F7-02 Definir interfaz independiente del controlador.
-- [ ] F7-03 Implementar SPI, controlador y fuente mínima.
+- [ ] F7-01 Confirmar expansor, dirección I2C y alimentación del módulo.
+- [ ] F7-02 Adaptar la interfaz a filas y columnas del LCD 16x2.
+- [ ] F7-03 Implementar I2C y el controlador del LCD de caracteres.
 - [ ] F7-04 Crear tarea propietaria y cola de actualizaciones.
 - [ ] F7-05 Mostrar banner, operación y resultado.
 - [ ] F7-06 Verificar que UART funciona con el display desconectado.
 
-Criterio de salida: salida secundaria funcional y fallos reportados sin bloquear el kernel.
+Criterio de salida: LCD 16x2 funcional y fallos reportados sin bloquear el kernel.
 
 ## Fase 8 — Integración, pruebas y entrega
 

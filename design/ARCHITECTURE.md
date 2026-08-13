@@ -14,7 +14,7 @@
 │ scheduler | TCB | timer | context switch     │
 ├──────────────────────────────────────────────┤
 │ Drivers                                      │
-│ UART | SPI | GPIO | timer                    │
+│ UART | I2C | GPIO | timer                    │
 ├──────────────────────────────────────────────┤
 │ RP2040 / Cortex-M0+                          │
 └──────────────────────────────────────────────┘
@@ -75,8 +75,8 @@ Cola de resultados
 ### Display
 
 - interfaz abstracta;
-- controlador SPI;
-- renderizado mínimo de texto;
+- controlador LCD 16x2 sobre I2C;
+- escritura por filas y columnas;
 - páginas de estado;
 - cola de actualizaciones.
 
@@ -123,7 +123,7 @@ queda en `TASK_READY`.
 
 ## Restricciones de memoria
 
-- No usar framebuffer completo en la primera versión.
+- No mantener una copia dinámica del contenido del LCD en la primera versión.
 - No usar heap en la primera versión.
 - Pilas estáticas con tamaño definido.
 - Colas de capacidad fija.

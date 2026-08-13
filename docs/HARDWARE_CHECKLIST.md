@@ -12,7 +12,7 @@
 - Adaptador USB-UART de 3.3 V.
 - Analizador lógico.
 - LED y resistencia para pruebas.
-- Display SPI, modelo por confirmar.
+- LCD de caracteres 16x2 con interfaz I2C.
 
 ## Precauciones
 
@@ -20,6 +20,9 @@
 - No aplicar 5 V directamente a GPIO.
 - Verificar alimentación y tierra común.
 - Confirmar el controlador del display antes de cablearlo.
+- Confirmar el expansor y la dirección I2C del módulo antes de implementarlo.
+- No conectar SDA o SCL al RP2040 si el módulo mantiene pull-ups a 5 V; usar
+  niveles de 3.3 V compatibles o un conversor de nivel bidireccional.
 
 ## Cableado UART de bring-up
 

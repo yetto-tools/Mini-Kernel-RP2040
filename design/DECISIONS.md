@@ -64,9 +64,9 @@ Estado: aceptada.
 
 ## ADR-005 Display
 
-Decisión: salida gráfica SPI mediante una interfaz abstracta. El controlador físico se definirá cuando se confirme el módulo disponible.
+Decisión original: salida gráfica SPI mediante una interfaz abstracta.
 
-Estado: pendiente de hardware.
+Estado: reemplazada por ADR-016.
 
 ## ADR-006 Planificador
 
@@ -98,7 +98,8 @@ Decisión: no usar framebuffer completo en la versión 1.
 
 Motivo: reducir consumo de SRAM y complejidad.
 
-Estado: aceptada.
+Estado: sin aplicación directa tras seleccionar un LCD de caracteres; se conserva
+como antecedente de diseño.
 
 ## ADR-011 Configuración UART inicial
 
@@ -143,3 +144,15 @@ Motivo: evita heap, establece límites explícitos y permite que diagnóstico y
 scheduler observen el mismo modelo sin exponer escritura directa sobre la tabla.
 
 Estado: aceptada.
+
+## ADR-016 LCD de caracteres
+
+Decisión: usar un LCD de caracteres 16x2 mediante I2C como salida secundaria. La
+UART continúa siendo la consola obligatoria y el kernel debe arrancar aunque el
+LCD esté ausente. El expansor, la dirección I2C, los pines y la alimentación se
+confirmarán físicamente antes de implementar el driver.
+
+Motivo: corresponde al hardware disponible y elimina la necesidad de fuente y
+renderizado de píxeles.
+
+Estado: aceptada; detalles eléctricos y del expansor pendientes de inspección.

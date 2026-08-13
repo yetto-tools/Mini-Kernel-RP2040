@@ -15,12 +15,12 @@ Diseñar e implementar un mini-kernel preventivo para RP2040 con:
 - Shell por UART.
 - Servicio matemático con suma, resta, multiplicación, división, potencia y raíz.
 - Monitor de procesos y recursos.
-- Salida opcional a una pantalla gráfica SPI.
+- Salida opcional a un LCD de caracteres 16x2 mediante I2C.
 - Benchmarks de latencia, cambios de contexto y operaciones matemáticas.
 
 ## Alcance de la primera versión
 
-La versión inicial debe funcionar en un solo núcleo y usar UART como entrada y salida principal. La pantalla SPI será una salida secundaria. No se implementarán inicialmente USB, tarjeta SD, red, sistema de archivos persistente ni interfaz gráfica compleja.
+La versión inicial debe funcionar en un solo núcleo y usar UART como entrada y salida principal. El LCD 16x2 I2C será una salida secundaria. No se implementarán inicialmente USB, tarjeta SD, red, sistema de archivos persistente ni interfaz gráfica compleja.
 
 ## Estrategia de implementación
 
@@ -28,7 +28,7 @@ La versión inicial debe funcionar en un solo núcleo y usar UART como entrada y
 2. Mantener una capa de abstracción para que los componentes del kernel no dependan directamente del SDK.
 3. Implementar y probar primero UART, temporización y tareas cooperativas.
 4. Añadir cambio de contexto preventivo.
-5. Añadir shell, parser, servicio matemático y salida SPI.
+5. Añadir shell, parser, servicio matemático y salida LCD por I2C.
 6. Sustituir progresivamente componentes del SDK cuando el objetivo académico requiera control bare-metal directo.
 
 ## Documentación de uso

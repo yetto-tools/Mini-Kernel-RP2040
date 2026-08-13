@@ -72,16 +72,16 @@ Salida: monitor interactivo por UART.
 
 Salida: comandos matemáticos sin bloquear la shell.
 
-## Fase 7: display SPI
+## Fase 7: LCD 16x2 I2C
 
-- Confirmar modelo del controlador.
-- SPI.
+- Confirmar expansor, dirección y niveles eléctricos.
+- I2C.
 - Interfaz de display.
-- Fuente mínima.
+- Escritura por filas y columnas.
 - Tarea display.
 - Pantallas de estado.
 
-Salida: estado y resultados visibles.
+Salida: estado y resultados visibles en el LCD.
 
 ## Fase 8: integración y entrega
 

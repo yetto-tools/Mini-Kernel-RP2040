@@ -2,7 +2,7 @@
 
 ## Nombre provisional
 
-MiniKernel RP2040 con shell, servicio matemático y monitor SPI.
+MiniKernel RP2040 con shell, servicio matemático y LCD 16x2 I2C.
 
 ## Contexto académico
 
@@ -25,7 +25,7 @@ El proyecto está orientado al curso Arquitectura de Computadoras II. Debe demos
 - RP2040, preferentemente Raspberry Pi Pico.
 - Un solo núcleo durante la versión 1.
 - UART como consola primaria.
-- Display SPI opcional como monitor visual.
+- LCD 16x2 I2C opcional como monitor de texto.
 - Alimentación y niveles lógicos de 3.3 V.
 
 ## Funciones principales
@@ -39,7 +39,7 @@ El proyecto está orientado al curso Arquitectura de Computadoras II. Debe demos
 7. Shell de comandos.
 8. Servicio matemático.
 9. Monitor de procesos.
-10. Salida SPI.
+10. Salida LCD mediante I2C.
 11. Benchmarks.
 
 ## Operaciones matemáticas
@@ -71,4 +71,4 @@ kernel> benchmark sqrt 1 1000
 kernel> display status
 ```
 
-El sistema devuelve resultados, mantiene tareas independientes y muestra un resumen en la pantalla SPI.
+El sistema devuelve resultados, mantiene tareas independientes y muestra un resumen en el LCD 16x2.

@@ -19,5 +19,5 @@ void display_show_status(const char *line1, const char *line2)
     }
 
     (void)active_driver->write_text(0, 0, line1);
-    (void)active_driver->write_text(0, 16, line2);
+    (void)active_driver->write_text(0, 1, line2);
 }

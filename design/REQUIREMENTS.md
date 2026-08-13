@@ -64,9 +64,9 @@ Debe detectar, como mínimo:
 - argumento faltante;
 - trabajo inexistente.
 
-### RF-10 Display SPI
+### RF-10 LCD 16x2 I2C
 
-Cuando el display esté habilitado debe mostrar:
+Cuando el LCD esté habilitado debe mostrar, ajustado a dos filas de 16 caracteres:
 
 - estado del kernel;
 - operación actual;

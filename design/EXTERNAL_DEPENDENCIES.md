@@ -21,13 +21,15 @@ PICO_SDK_PATH
 
 Debe apuntar al directorio local del Pico SDK.
 
-## Display
+## LCD 16x2 I2C
 
-El controlador del display SPI queda pendiente hasta confirmar el modelo físico:
+El LCD de caracteres está confirmado. Antes de implementar el driver falta
+inspeccionar el módulo y registrar:
 
-- ST7735;
-- ST7789;
-- ILI9341;
-- otro.
+- modelo del expansor I2C, comúnmente pero no necesariamente PCF8574;
+- dirección detectada en el bus;
+- alimentación requerida;
+- nivel de los pull-ups de SDA y SCL;
+- asignación de pines entre expansor y LCD.
 
-No se debe implementar un driver específico sin confirmar el controlador.
+No se debe asumir dirección ni mapa de bits sin confirmar el módulo físico.
